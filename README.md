@@ -2,8 +2,8 @@
 - 👀 I’m interested in IT
 - 🌱 I’m currently learning IT
 - 💞️ I’m looking to collaborate on IT
-- 📫 How to reach me @
-- 😄 Pronouns: 
+- 📫 How to reach me @ https://www.facebook.com/jpc3000
+- 😄 Pronouns: sir
 - ⚡ Fun fact: 
 
 <!---
